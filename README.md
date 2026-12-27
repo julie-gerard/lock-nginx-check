@@ -1,0 +1,1 @@
+Queries a SQLite database of deployed package locks prior to an nginx reload precheck, writing plain TSV rows with no color by default.
